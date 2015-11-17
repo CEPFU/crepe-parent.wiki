@@ -43,3 +43,4 @@ Additionally, the application can specify its own notifications in the `notifica
   }
 }
 ```
+
