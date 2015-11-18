@@ -25,7 +25,7 @@ In a shell, run the following command (if you are on OS X you will need to run t
 docker run --rm -e POSTGRES_USER=ems -e POSTGRES_PASSWORD=ems -p 5432:5432 kaltsimon/ems-database:latest
 ```
 This will download the latest version of the docker container for the database server.
-If u are using `boot2docker` then u need to set the ip/port of the vm to localhost:
+If you are using `boot2docker` then you need to set the ip/port of the vm to localhost:
 
 ```sh
 boot2docker ssh -L 0.0.0.0:5432:localhost:5432
