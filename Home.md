@@ -13,5 +13,10 @@ The second kind of data is the collected data itself. This is saved because of r
 ![The database design](https://rawgit.com/CEPFU/crepe-parent/master/documentation/er.svg)
 
 ##Frontend
+TODO
+
+##Middleware
+[Look Here](https://github.com/CEPFU/crepe-parent/wiki/Middleware)
 
 ##Backend
+[Look Here](https://github.com/CEPFU/crepe-parent/wiki/Backend)
