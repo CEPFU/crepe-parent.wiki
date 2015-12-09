@@ -1,1 +1,2 @@
-Welcome to the crepe-parent wiki!
+The crepe-parent project combines several tools to provide a system where weather data, for a specific location, can be requested through a mobile device. Once a location is registered the backend will consider it in its next run.
+The backend will search multiple sources for weather data. It collects forecasts, current data, and past data. The  user of the app has to decide which data he wants to see due to the fact that lots of data will be produced.
