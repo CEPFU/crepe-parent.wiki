@@ -10,7 +10,7 @@ The database simplified holds two different kinds of data.
 The first kind of data is location data. It is provided by the interested users and should be used for data collection.
 The second kind of data is the collected data itself. This is saved because of replay and simulation reasons.
 
-![The database design](https://github.com/CEPFU/crepe-parent/blob/master/documentation/er.svg)
+![The database design](https://rawgit.com/CEPFU/crepe-parent/master/documentation/er.svg)
 
 ##Frontend
 
