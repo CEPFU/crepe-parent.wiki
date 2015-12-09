@@ -16,7 +16,9 @@ The second kind of data is the collected data itself. This is saved because of r
 TODO
 
 ##Middleware
-[Look Here](https://github.com/CEPFU/crepe-parent/wiki/Middleware)
+The middleware is an event management engine developed in an earlier project. Its purpose is to get events from different sources and filter them by specified criteria.
+In this case the sources are the weather importers that collect weather data from several services.
+the filtering criteria is provided by the end user who just wants to see a small part of the collected data because he can't be interested in everything that is collected.
 
 ##Backend
 [Look Here](https://github.com/CEPFU/crepe-parent/wiki/Backend)
