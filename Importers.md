@@ -29,4 +29,4 @@ This method gives a list of Location where weather data is requested for and wan
 ```java protected abstract long getServiceTimeout();```  
 This method wants indicates how much time shall pass before your importer can be run again. This is important because not all sources provide data very often and some source have limitations on the amount of requests you can send in a specific amount of time.
 
-* The created importer can be configured in the ImporterDatabase tool, if added correctly to it's claaspath.
+* The created importer can be configured in the ImporterDatabase tool, if added correctly to it's classpath.
