@@ -31,6 +31,10 @@ If you are using `boot2docker` then you need to set the ip/port of the vm to loc
 boot2docker ssh -L 0.0.0.0:5432:localhost:5432
 ```
 
+If you are using `docker-machine` then use the following:
+
+```ssh -L 5432:localhost:5432 -i ~/.docker/machine/machines/<MACHINE>/id_rsa docker@$(docker-machine ip <MACHINE>)```
+
 # 4. Downloading the data:
 1. Using a shell, go into the `importer-launcher` directory.
 2. In the subfolder `target` there should already be a `jar`-file for the module. If there isn't, run `mvn package` to create it.
