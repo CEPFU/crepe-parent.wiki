@@ -33,7 +33,9 @@ boot2docker ssh -L 0.0.0.0:5432:localhost:5432
 
 If you are using `docker-machine` then use the following:
 
-```ssh -L 5432:localhost:5432 -i ~/.docker/machine/machines/<MACHINE>/id_rsa docker@$(docker-machine ip <MACHINE>)```
+```sh
+ssh -L 5432:localhost:5432 -i ~/.docker/machine/machines/<MACHINE>/id_rsa docker@$(docker-machine ip <MACHINE>)
+```
 
 # 4. Downloading the data:
 1. Using a shell, go into the `importer-launcher` directory.
