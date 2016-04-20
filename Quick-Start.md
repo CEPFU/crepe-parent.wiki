@@ -60,7 +60,7 @@ mvn spring-boot:run -pl rest-endpoint
 ```
 
 # 7. Testing the front end:
-For this step you will need [Node.js](https://nodejs.org/) and the CLI for the [Ionic Framework](http://ionicframework.com/getting-started/).
+For this step you will need [Node.js](https://nodejs.org/) (Version 4!) and the CLI for the [Ionic Framework](http://ionicframework.com/getting-started/).
 
 1. Start a shell and point it to the `ionic-front` directory.
 2. Run `./run.sh`. This will download all necessary packages and finally open a browser with the app.
